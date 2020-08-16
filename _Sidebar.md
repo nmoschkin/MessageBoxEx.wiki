@@ -1,4 +1,4 @@
-- [DataTools.MessageBoxEx Namespace](N_DataTools_MessageBoxEx)
+- [Namespace](N_DataTools_MessageBoxEx)
   - [MessageBoxEx Class](T_DataTools_MessageBoxEx_MessageBoxEx)
     - [Show Method](Overload_DataTools_MessageBoxEx_MessageBoxEx_Show)
   - [MessageBoxExButton Class](T_DataTools_MessageBoxEx_MessageBoxExButton)
