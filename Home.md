@@ -1,23 +1,68 @@
-# Welcome to DataTools.MessageBoxEx
+# DataTools.MessageBoxEx #
 
-DataTools.MessageBoxEx is a highly customizable replacement for the system MessageBox class for both WPF and WinForms applications. It is intended to look and behave as closely as possible to the native MessageBox.
+## Customizable replacement for the system **MessageBox** class ##
+
+DataTools.MessageBoxEx is a highly customizable replacement for the system MessageBox class for both WPF and WinForms applications. 
+
+It is intended to look and behave as closely as possible to the native MessageBox.
+
+*(The message box will render in the Visual Style of the calling application.)*
+
+### [DataTools.MesssageBoxEx Namespace](N_DataTools_MessageBoxEx) ###
+
+### Some features include: ###
+
+- **Custom Buttons**
+
+    You can define completely custom buttons that return either a standard **MessageBoxResult** or a custom result of any type.
+
+    ![](https://raw.githubusercontent.com/ironywrit/MessageBoxEx/master/Screenshots/screenshot1.png)
+
+- **Custom Icons**
+
+    The main icon and buttons icons are completely customizable:
+
+    ![](https://raw.githubusercontent.com/ironywrit/MessageBoxEx/master/Screenshots/screenshot6.png)
+
+- **Control Over Sounds**
+
+    When the message box is shown it can:
+
+    - Play the default system sound for a specific system icon.
+    - Play a different system sound.
+    - Mute sounds, altogether.
+
+- **Standard System Dialog Boxes**
+
+    -  OK button
+    -  OK and Cancel buttons
+    -  Yes and No buttons
+    -  Yes, No, and Cancel buttons
+    -  Yes, No, Yes To All, and Cancel buttons
+    -  Abort, Retry, and Ignore buttons
+
+    ![](https://raw.githubusercontent.com/ironywrit/MessageBoxEx/master/Screenshots/screenshot4.png)
+
+- **Check Boxes**
+
+    A checkbox option can be placed immediately to the left of the buttons on the message box.
+    *  (Note, a checkbox and a hyperlink cannot appear together, at the same time)
+
+    ![](https://raw.githubusercontent.com/ironywrit/MessageBoxEx/master/Screenshots/screenshot3.png)
+
+- **Hyper Links**
+
+    A hyperlink that can execute any location that is valid in the Windows shell (applications, URLs, special folders, etc.)
+    * Note: a checkbox and a hyperlink cannot appear together, at the same time.
+    * In keyboard navigation, the hyperlink on the message box can be activated by pressing **Ctrl + Enter**
+
+    ![](https://raw.githubusercontent.com/ironywrit/MessageBoxEx/master/Screenshots/screenshot2.png)
 
 
+- **Drop-Down Menus**
 
-## Features
-
-Some of the features of this class are:
-&nbsp;<ul><li>
-_ContentLayout.content_ - Use the content layout file to manage the conceptual content in the project and define its layout in the table of contents.</li><li>
-The _.\media_ folder - Place images in this folder that you will reference from conceptual content using `medialLink` or `mediaLinkInline` elements. If you will not have any images in the file, you may remove this folder.</li><li>
-The _.\icons_ folder - This contains a default logo for the help file. You may replace it or remove it and the folder if not wanted. If removed or if you change the file name, update the **Transform Args** project properties page by removing or changing the filename in the `logoFile` transform argument. Note that unlike images referenced from conceptual topics, the logo file should have its **BuildAction** property set to `Content`.</li><li>
-The _.\Content_ folder - Use this to store your conceptual topics. You may name the files and organize them however you like. One suggestion is to lay the files out on disk as you have them in the content layout file as shown in this project but the choice is yours. Files can be added via the Solution Explorer or from within the content layout file editor. Files must appear in the content layout file in order to be compiled into the help file.</li></ul>&nbsp;
-See the **Conceptual Content** topics in the Sandcastle Help File Builder's help file for more information. See the **Sandcastle MAML Guide** for details on Microsoft Assistance Markup Language (MAML) which is used to create these topics.
+    Custom buttons can have a drop-down menu with arrow button attached.
+    * In keyboard navigation, the hyperlink on the message box can be activated by pressing **Ctrl + Down Arrow**
 
 
-
-## See Also
-
-
-#### Other Resources
-<a href="629646a5-2dfd-44b6-9ef2-79b362b85c7b">Version History</a><br />
+    ![](https://raw.githubusercontent.com/ironywrit/MessageBoxEx/master/Screenshots/screenshot5.png)
