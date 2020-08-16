@@ -8,6 +8,3 @@
   - [MessageBoxExIcons Enumeration](T_DataTools_MessageBoxEx_MessageBoxExIcons)
   - [MessageBoxExResult Enumeration](T_DataTools_MessageBoxEx_MessageBoxExResult)
   - [OptionTextMode Enumeration](T_DataTools_MessageBoxEx_OptionTextMode)
-- [Welcome to DataTools.MessageBoxEx](b7577c79-ced4-4763-baa9-8b6e0481078c)
-- [Version History](629646a5-2dfd-44b6-9ef2-79b362b85c7b)
-  - [Version 1.0.0.0](53ab061e-661e-44bd-9376-23769f033de4)
