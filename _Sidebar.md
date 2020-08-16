@@ -1,6 +1,6 @@
 - [DataTools.MessageBoxEx Namespace](N_DataTools_MessageBoxEx)
   - [MessageBoxEx Class](T_DataTools_MessageBoxEx_MessageBoxEx)
-    - [MessageBoxEx.Show Method](Overload_DataTools_MessageBoxEx_MessageBoxEx_Show)
+    - [Show Method](Overload_DataTools_MessageBoxEx_MessageBoxEx_Show)
   - [MessageBoxExButton Class](T_DataTools_MessageBoxEx_MessageBoxExButton)
   - [MessageBoxExButtonSet Enumeration](T_DataTools_MessageBoxEx_MessageBoxExButtonSet)
   - [MessageBoxExConfig Class](T_DataTools_MessageBoxEx_MessageBoxExConfig)
