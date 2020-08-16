@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2020.3.6.0" projectFile="C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\HelpFileProject.shfbproj" started="8/15/2020 10:41:36 PM">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2020.3.6.0" projectFile="C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\HelpFileProject.shfbproj" started="8/15/2020 11:11:27 PM">
 <buildStep step="Initializing">
 Finding tools...
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
@@ -9,8 +9,13 @@ Locating components in the following folder(s):
     C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\
 Using framework reflection data for &#39;.NET Framework 4.7.2&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Data\.NETFramework&#39;
 Using presentation style &#39;Markdown&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown&#39;
+Loading and initializing plug-ins...
+Documented Entities Only Version 2020.3.6.0
+Copyright &#169; 2006-2020, Eric Woodruff, All Rights Reserved
 -------------------------------
 Clearing any prior web/markdown output...
+    Did not delete folder &#39;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\.git&#39; as it contains read-only or hidden folders/files
+    Ignoring folder &#39;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\.vs&#39;: The process cannot access the file &#39;slnx.sqlite&#39; because it is being used by another process.
 </buildStep>
 <buildStep step="ValidatingDocumentationSources">
 Validating and copying documentation source information
@@ -26,23 +31,25 @@ References to include:
     None
 
 Copying XML comments files
-    C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\MessageBoxEx\MessageBoxEx.xml -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\MessageBoxEx.xml
+    C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\MessageBoxEx\MessageBoxEx.xml -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\MessageBoxEx.xml
 SHFB: Warning BE0063: &#39;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\MessageBoxEx\bin\Debug\MessageBoxEx.xml&#39; matches a previously copied comments filename.  The duplicate will be copied to a unique name to preserve the comments it contains.
-    C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\MessageBoxEx\bin\Debug\MessageBoxEx.xml -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\{65a5aa6a-1f0f-474d-a042-67364f8dd4c8}
+    C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\MessageBoxEx\bin\Debug\MessageBoxEx.xml -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\{f6020737-4a5a-4c86-96a1-4c28ce9bda58}
 </buildStep>
 <buildStep step="GenerateSharedContent">
 Generating shared content files (en-US, English (United States))...
-    Last step completed in 00:00:00.0100
+    Last step completed in 00:00:00.0040
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0040
+    Last step completed in 00:00:00.0020
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
-[C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Current\Bin\MSBuild.exe - GenerateRefInfo.proj]
-Build started 8/15/2020 10:41:38 PM.
-Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
+<plugIn name="Documented Entities Only" behavior="Before" priority="-2147483648">
+Removing any API filter defined in the project...
+</plugIn>[C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Current\Bin\MSBuild.exe - GenerateRefInfo.proj]
+Build started 8/15/2020 11:11:29 PM.
+Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
 PrepareForBuild:
   Creating directory &quot;obj\Debug\&quot;.
 GenerateRefInfo:
@@ -52,25 +59,45 @@ GenerateRefInfo:
   No source code context base path specified.  Source context information is unavailable.
   Loaded 1 assemblies for reflection and 1 dependency assemblies.
   Wrote information on 1 namespaces, 8 types, and 68 members
-  Copying file from &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\reflection.org&quot; to &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\reflection.all&quot;.
+  Copying file from &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\reflection.org&quot; to &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\reflection.all&quot;.
   XslTransform (v2020.3.6.0)
   Copyright c 2006-2020, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2020, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
-Done Building Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\GenerateRefInfo.proj&quot; (default targets).
-    Last step completed in 00:00:02.8790
+Done Building Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\GenerateRefInfo.proj&quot; (default targets).
+<plugIn name="Documented Entities Only" behavior="After" priority="2147483647">
+Determining the documentation state of members in the documented assemblies...
+Building API filter based on the XML comments members...
+Regenerating reflection information based on the documented members API filter...
+[C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Current\Bin\MSBuild.exe - GenerateRefInfo.proj]
+Build started 8/15/2020 11:11:33 PM.
+Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\GenerateRefInfo.proj&quot; on node 1 (default targets).
+GenerateRefInfo:
+  MRefBuilder (v2020.3.6.0)
+  Copyright c 2006-2020, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2020, Eric Woodruff, All Rights Reserved.
+  No source code context base path specified.  Source context information is unavailable.
+  Loaded 1 assemblies for reflection and 1 dependency assemblies.
+  Wrote information on 1 namespaces, 8 types, and 68 members
+  Copying file from &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\reflection.org&quot; to &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\reflection.all&quot;.
+  XslTransform (v2020.3.6.0)
+  Copyright c 2006-2020, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright c 2006-2020, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
+Done Building Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\GenerateRefInfo.proj&quot; (default targets).
+</plugIn>    Last step completed in 00:00:06.7090
 </buildStep>
 <buildStep step="TransformReflectionInfo">
 Transforming reflection output...
 [C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Current\Bin\MSBuild.exe - TransformManifest.proj]
-Build started 8/15/2020 10:41:41 PM.
-Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\TransformManifest.proj&quot; on node 1 (default targets).
+Build started 8/15/2020 11:11:35 PM.
+Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\TransformManifest.proj&quot; on node 1 (default targets).
 TransformManifest:
   XslTransform (v2020.3.6.0)
   Copyright c 2006-2020, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2020, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\ApplyVSDocModel.xsl&#39;.
-  Copying file from &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\reflection.xml&quot; to &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\reflection.nofilenames&quot;.
+  Copying file from &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\reflection.xml&quot; to &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\reflection.nofilenames&quot;.
   XslTransform (v2020.3.6.0)
   Copyright c 2006-2020, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2020, Eric Woodruff, All Rights Reserved.
@@ -89,12 +116,12 @@ TransformManifest:
   Copyright c 2006-2020, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2020, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
-Done Building Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\TransformManifest.proj&quot; (default targets).
-    Last step completed in 00:00:02.1405
+Done Building Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\TransformManifest.proj&quot; (default targets).
+    Last step completed in 00:00:02.2390
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00.0150
+    Last step completed in 00:00:00.0160
 </buildStep>
 <buildStep step="CopyConceptualContent">
 Copying conceptual content...
@@ -104,133 +131,133 @@ Checking for code snippets files...
 Copying images and creating the media map file...
 Generating conceptual topic files
     Parsing topic file &#39;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\Content\Welcome.aml&#39;
-    C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\Content\Welcome.aml -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\ddueXml\b7577c79-ced4-4763-baa9-8b6e0481078c.xml
+    C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\Content\Welcome.aml -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\ddueXml\b7577c79-ced4-4763-baa9-8b6e0481078c.xml
     Parsing topic file &#39;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\Content\VersionHistory\VersionHistory.aml&#39;
-    C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\Content\VersionHistory\VersionHistory.aml -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\ddueXml\629646a5-2dfd-44b6-9ef2-79b362b85c7b.xml
+    C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\Content\VersionHistory\VersionHistory.aml -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\ddueXml\629646a5-2dfd-44b6-9ef2-79b362b85c7b.xml
     Parsing topic file &#39;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\Content\VersionHistory\v1.0.0.0.aml&#39;
-    C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\Content\VersionHistory\v1.0.0.0.aml -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\ddueXml\53ab061e-661e-44bd-9376-23769f033de4.xml
-    Last step completed in 00:00:00.0700
+    C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\Content\VersionHistory\v1.0.0.0.aml -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\ddueXml\53ab061e-661e-44bd-9376-23769f033de4.xml
+    Last step completed in 00:00:00.0570
 </buildStep>
 <buildStep step="CreateConceptualTopicConfigs">
 Creating conceptual topic configuration files...
     Companion files
     _ContentMetadata_.xml
     Merging topic IDs into manifest.xml
-    Last step completed in 00:00:00.0120
+    Last step completed in 00:00:00.0150
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
-C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\icons\Help.png -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\icons\Help.png
-    Last step completed in 00:00:00.0080
+C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\HelpFileProject\HelpFileProject\icons\Help.png -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\icons\Help.png
+    Last step completed in 00:00:00.0090
 </buildStep>
 <buildStep step="MergeTablesOfContents">
 Merging conceptual and additional tables of contents...
-    Last step completed in 00:00:00.0030
+    Last step completed in 00:00:00.0040
 </buildStep>
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file...
 [C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Current\Bin\MSBuild.exe - GenerateIntermediateTOC.proj]
-Build started 8/15/2020 10:41:43 PM.
-Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
+Build started 8/15/2020 11:11:38 PM.
+Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\GenerateIntermediateTOC.proj&quot; on node 1 (default targets).
 GenerateIntermediateTOC:
   XslTransform (v2020.3.6.0)
   Copyright c 2006-2020, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2020, Eric Woodruff, All Rights Reserved.
   Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
-Done Building Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\GenerateIntermediateTOC.proj&quot; (default targets).
+Done Building Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\GenerateIntermediateTOC.proj&quot; (default targets).
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:01.8640
+    Last step completed in 00:00:02.3240
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
     sandcastle.config
-    Last step completed in 00:00:00.0740
+    Last step completed in 00:00:00.0810
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
-C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\sandcastle.config
+C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\sandcastle.config
   Updating reference topic configurations.
   Updating conceptual topic configurations.
     Removing unused ExampleComponent.
-    Last step completed in 00:00:00.0070
+    Last step completed in 00:00:00.0080
 </buildStep>
 <buildStep step="BuildTopics">
 Building help topics...
 [C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Current\Bin\MSBuild.exe - BuildTopics.proj]
-Build started 8/15/2020 10:41:45 PM.
-Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\BuildTopics.proj&quot; on node 1 (default targets).
+Build started 8/15/2020 11:11:40 PM.
+Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\BuildTopics.proj&quot; on node 1 (default targets).
 BuildTopics:
   BuildAssembler (v2020.3.6.0)
   Copyright c 2006-2020, Microsoft Corporation, All Rights Reserved.
   Portions Copyright c 2006-2020, Eric Woodruff, All Rights Reserved.
   Loading configuration...
   Processing topics...
-BuildAssembler : warning : ShowMissingComponent: [N:DataTools.MessageBoxEx] Missing &lt;summary&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(DataTools.MessageBoxEx.MessageBoxExConfig)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,DataTools.MessageBoxEx.MessageBoxExButtonSet)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,DataTools.MessageBoxEx.MessageBoxExButtonSet,DataTools.MessageBoxEx.MessageBoxExIcons)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,System.Collections.Generic.IEnumerable{DataTools.MessageBoxEx.MessageBoxExButton},DataTools.MessageBoxEx.MessageBoxExIcons,System.Object@)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,System.String,DataTools.MessageBoxEx.MessageBoxExButtonSet,DataTools.MessageBoxEx.MessageBoxExIcons,System.Boolean@)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,System.String,System.Collections.Generic.IEnumerable{DataTools.MessageBoxEx.MessageBoxExButton},DataTools.MessageBoxEx.MessageBoxExIcons,System.Object@,System.Boolean@)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\BuildTopics.proj]
-BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,System.String,System.Collections.Generic.IEnumerable{DataTools.MessageBoxEx.MessageBoxExButton},System.Drawing.Bitmap,System.Object@,System.Boolean@)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [N:DataTools.MessageBoxEx] Missing &lt;summary&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(DataTools.MessageBoxEx.MessageBoxExConfig)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,DataTools.MessageBoxEx.MessageBoxExButtonSet)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,DataTools.MessageBoxEx.MessageBoxExButtonSet,DataTools.MessageBoxEx.MessageBoxExIcons)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,System.Collections.Generic.IEnumerable{DataTools.MessageBoxEx.MessageBoxExButton},DataTools.MessageBoxEx.MessageBoxExIcons,System.Object@)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,System.String,DataTools.MessageBoxEx.MessageBoxExButtonSet,DataTools.MessageBoxEx.MessageBoxExIcons,System.Boolean@)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,System.String,System.Collections.Generic.IEnumerable{DataTools.MessageBoxEx.MessageBoxExButton},DataTools.MessageBoxEx.MessageBoxExIcons,System.Object@,System.Boolean@)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\BuildTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,System.String,System.Collections.Generic.IEnumerable{DataTools.MessageBoxEx.MessageBoxExButton},System.Drawing.Bitmap,System.Object@,System.Boolean@)] Missing &lt;returns&gt; documentation [C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\BuildTopics.proj]
   Processed 54 topic(s)
   9 warning(s)
   CopyFromIndexComponent: &quot;metadata&quot; in-memory cache entries used: 1 of 15.
   ResolveArtLinksComponent: Copying media files...
   CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 4 of 15.
   CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 3 of 30.
-Done Building Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\BuildTopics.proj&quot; (default targets).
-    Last step completed in 00:00:07.1710
+Done Building Project &quot;C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\BuildTopics.proj&quot; (default targets).
+    Last step completed in 00:00:08.7610
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00.0030
+    Last step completed in 00:00:00.0050
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertCaution.png -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\AlertCaution.png
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertNote.png -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\AlertNote.png
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertSecurity.png -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\AlertSecurity.png
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CFW.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\CFW.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CodeExample.png -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\CodeExample.png
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privclass.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\privclass.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privdelegate.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\privdelegate.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privenumeration.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\privenumeration.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privevent.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\privevent.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privextension.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\privextension.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privfield.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\privfield.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privinterface.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\privinterface.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privmethod.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\privmethod.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privproperty.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\privproperty.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privstructure.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\privstructure.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protclass.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\protclass.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protdelegate.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\protdelegate.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protenumeration.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\protenumeration.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protevent.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\protevent.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protextension.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\protextension.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protfield.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\protfield.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protinterface.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\protinterface.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protmethod.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\protmethod.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protoperator.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\protoperator.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protproperty.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\protproperty.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protstructure.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\protstructure.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubclass.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\pubclass.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubdelegate.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\pubdelegate.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubenumeration.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\pubenumeration.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubevent.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\pubevent.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubextension.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\pubextension.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubfield.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\pubfield.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubinterface.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\pubinterface.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubmethod.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\pubmethod.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\puboperator.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\puboperator.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubproperty.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\pubproperty.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubstructure.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\pubstructure.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\slMobile.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\slMobile.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\static.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\media\xna.gif
-C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx\Help\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.2410
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertCaution.png -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\AlertCaution.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertNote.png -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\AlertNote.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\AlertSecurity.png -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\AlertSecurity.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CFW.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\CFW.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\CodeExample.png -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\CodeExample.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privclass.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\privclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privdelegate.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\privdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privenumeration.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\privenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privevent.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\privevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privextension.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\privextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privfield.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\privfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privinterface.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\privinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privmethod.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\privmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privproperty.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\privproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\privstructure.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\privstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protclass.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\protclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protdelegate.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\protdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protenumeration.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\protenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protevent.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\protevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protextension.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\protextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protfield.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\protfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protinterface.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\protinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protmethod.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\protmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protoperator.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\protoperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protproperty.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\protproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\protstructure.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\protstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubclass.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\pubclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubdelegate.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\pubdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubenumeration.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\pubenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubevent.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\pubevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubextension.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\pubextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubfield.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\pubfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubinterface.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\pubinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubmethod.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\pubmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\puboperator.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\puboperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubproperty.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\pubproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\pubstructure.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\pubstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\slMobile.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\slMobile.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\static.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\static.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\media\xna.gif -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\media\xna.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\Markdown\MarkdownContent\_Footer.md -&gt; C:\Users\theim\Desktop\Projects\Personal Projects\Repos\ironywrit\MessageBoxEx.wiki\Working\Output\Markdown\_Footer.md
+    Last step completed in 00:00:00.3960
 </buildStep>
 <buildStep step="GenerateHelpFormatTableOfContents">
 Executing informational Generate Table of Contents build step for plug-ins (not used for Markdown)
@@ -246,15 +273,15 @@ Generating markdown content...
   Finished generating 54 topics
   Copying content to output folder...
   Finished copying 98 files
-    Last step completed in 00:00:01.7050
+    Last step completed in 00:00:03.5190
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.0520
+    Last step completed in 00:00:00.4070
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 8/15/2020 10:41:54 PM.  Total time: 00:00:17.7655
+Build completed successfully at 8/15/2020 11:11:53 PM.  Total time: 00:00:25.9870
 
 </buildStep>
 </shfbBuild>

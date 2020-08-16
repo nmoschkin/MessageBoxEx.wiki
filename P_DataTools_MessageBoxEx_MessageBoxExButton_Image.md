@@ -3,7 +3,7 @@
 
 Custom icon
 
-**Namespace:**&nbsp;<a href="N_DataTools_MessageBoxEx.md">DataTools.MessageBoxEx</a><br />**Assembly:**&nbsp;MessageBoxEx (in MessageBoxEx.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx</a><br />**Assembly:**&nbsp;MessageBoxEx (in MessageBoxEx.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 
@@ -27,4 +27,4 @@ Type: <a href="https://docs.microsoft.com/dotnet/api/system.drawing.bitmap" targ
 
 
 #### Reference
-<a href="T_DataTools_MessageBoxEx_MessageBoxExButton.md">MessageBoxExButton Class</a><br /><a href="N_DataTools_MessageBoxEx.md">DataTools.MessageBoxEx Namespace</a><br />
+<a href="T_DataTools_MessageBoxEx_MessageBoxExButton">MessageBoxExButton Class</a><br /><a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx Namespace</a><br />

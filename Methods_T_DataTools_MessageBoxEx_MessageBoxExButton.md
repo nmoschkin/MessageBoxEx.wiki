@@ -1,7 +1,7 @@
 # MessageBoxExButton Methods
  
 
-The <a href="T_DataTools_MessageBoxEx_MessageBoxExButton.md">MessageBoxExButton</a> type exposes the following members.
+The <a href="T_DataTools_MessageBoxEx_MessageBoxExButton">MessageBoxExButton</a> type exposes the following members.
 
 
 ## Methods
@@ -24,4 +24,4 @@ Returns a string that represents the current object.
 
 
 #### Reference
-<a href="T_DataTools_MessageBoxEx_MessageBoxExButton.md">MessageBoxExButton Class</a><br /><a href="N_DataTools_MessageBoxEx.md">DataTools.MessageBoxEx Namespace</a><br />
+<a href="T_DataTools_MessageBoxEx_MessageBoxExButton">MessageBoxExButton Class</a><br /><a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx Namespace</a><br />

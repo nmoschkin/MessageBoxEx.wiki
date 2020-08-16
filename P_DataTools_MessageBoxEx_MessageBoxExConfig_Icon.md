@@ -3,7 +3,7 @@
 
 Specifies the icon displayed to the left of the message, in the message box.
 
-**Namespace:**&nbsp;<a href="N_DataTools_MessageBoxEx.md">DataTools.MessageBoxEx</a><br />**Assembly:**&nbsp;MessageBoxEx (in MessageBoxEx.dll) Version: 1.0.0.0 (1.0.0.0)
+**Namespace:**&nbsp;<a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx</a><br />**Assembly:**&nbsp;MessageBoxEx (in MessageBoxEx.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 
@@ -21,10 +21,10 @@ Public Property Icon As MessageBoxExIcons
 
 
 #### Property Value
-Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExIcons.md">MessageBoxExIcons</a>
+Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExIcons">MessageBoxExIcons</a>
 
 ## See Also
 
 
 #### Reference
-<a href="T_DataTools_MessageBoxEx_MessageBoxExConfig.md">MessageBoxExConfig Class</a><br /><a href="N_DataTools_MessageBoxEx.md">DataTools.MessageBoxEx Namespace</a><br />
+<a href="T_DataTools_MessageBoxEx_MessageBoxExConfig">MessageBoxExConfig Class</a><br /><a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx Namespace</a><br />
