@@ -1,9 +1,5 @@
 # DataTools.MessageBoxEx Namespace
  
-
-\[Missing <summary> documentation for "N:DataTools.MessageBoxEx"\]
-
-
 ## Classes
 &nbsp;<table><tr><th></th><th>Class</th><th>Description</th></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DataTools_MessageBoxEx_MessageBoxEx">MessageBoxEx</a></td><td>
 Enhanced Windows Desktop MessageBox replacement</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DataTools_MessageBoxEx_MessageBoxExButton">MessageBoxExButton</a></td><td>
