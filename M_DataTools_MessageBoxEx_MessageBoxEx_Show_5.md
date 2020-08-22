@@ -1,4 +1,4 @@
-# MessageBoxEx.Show Method (String, String, String, MessageBoxExButtonSet, MessageBoxExIcons, Boolean)
+# MessageBoxEx.Show Method (String, String, String, MessageBoxExType, MessageBoxExIcons, Boolean)
  
 
 Shows a message box with a message, title, standard buttons, a standard icon, and an option toggle.
@@ -13,7 +13,7 @@ public static MessageBoxExResult Show(
 	string message,
 	string title,
 	string optionText,
-	MessageBoxExButtonSet buttons,
+	MessageBoxExType type,
 	MessageBoxExIcons icon,
 	out bool optionResult
 )
@@ -25,7 +25,7 @@ Public Shared Function Show (
 	message As String,
 	title As String,
 	optionText As String,
-	buttons As MessageBoxExButtonSet,
+	type As MessageBoxExType,
 	icon As MessageBoxExIcons,
 	<OutAttribute> ByRef optionResult As Boolean
 ) As MessageBoxExResult
@@ -33,10 +33,10 @@ Public Shared Function Show (
 
 
 #### Parameters
-&nbsp;<dl><dt>message</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Text to display in the dialog box</dd><dt>title</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Title of the dialog box</dd><dt>optionText</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Option toggle button message.</dd><dt>buttons</dt><dd>Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExButtonSet">DataTools.MessageBoxEx.MessageBoxExButtonSet</a><br />An IEnumerable of MessageBoxExButton objects.</dd><dt>icon</dt><dd>Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExIcons">DataTools.MessageBoxEx.MessageBoxExIcons</a><br />The standard icon for the box.</dd><dt>optionResult</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank">System.Boolean</a><br />The result of the option toggle button.</dd></dl>
+&nbsp;<dl><dt>message</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Text to display in the dialog box</dd><dt>title</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Title of the dialog box</dd><dt>optionText</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Option toggle button message</dd><dt>type</dt><dd>Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExType">DataTools.MessageBoxEx.MessageBoxExType</a><br />A standard <a href="T_DataTools_MessageBoxEx_MessageBoxExType">MessageBoxExType</a> value</dd><dt>icon</dt><dd>Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExIcons">DataTools.MessageBoxEx.MessageBoxExIcons</a><br />A standard <a href="T_DataTools_MessageBoxEx_MessageBoxExIcons">MessageBoxExIcons</a> value</dd><dt>optionResult</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank">System.Boolean</a><br />The result of the option toggle button</dd></dl>
 
 #### Return Value
-Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a><br />\[Missing <returns> documentation for "M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,System.String,DataTools.MessageBoxEx.MessageBoxExButtonSet,DataTools.MessageBoxEx.MessageBoxExIcons,System.Boolean@)"\]
+Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a><br />A <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a> value
 
 ## See Also
 

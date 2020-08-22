@@ -1,4 +1,4 @@
-# MessageBoxEx.Show Method (String, String, MessageBoxExButtonSet)
+# MessageBoxEx.Show Method (String, String, MessageBoxExType)
  
 
 Show a standard box with a message, a title.
@@ -12,7 +12,7 @@ Show a standard box with a message, a title.
 public static MessageBoxExResult Show(
 	string message,
 	string title,
-	MessageBoxExButtonSet buttons
+	MessageBoxExType type
 )
 ```
 
@@ -21,16 +21,16 @@ public static MessageBoxExResult Show(
 Public Shared Function Show ( 
 	message As String,
 	title As String,
-	buttons As MessageBoxExButtonSet
+	type As MessageBoxExType
 ) As MessageBoxExResult
 ```
 
 
 #### Parameters
-&nbsp;<dl><dt>message</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Text to display in the box</dd><dt>title</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />The title of the dialog box</dd><dt>buttons</dt><dd>Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExButtonSet">DataTools.MessageBoxEx.MessageBoxExButtonSet</a><br />The buttons to show</dd></dl>
+&nbsp;<dl><dt>message</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Text to display in the box</dd><dt>title</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />The title of the dialog box</dd><dt>type</dt><dd>Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExType">DataTools.MessageBoxEx.MessageBoxExType</a><br />A standard <a href="T_DataTools_MessageBoxEx_MessageBoxExType">MessageBoxExType</a> value</dd></dl>
 
 #### Return Value
-Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a><br />\[Missing <returns> documentation for "M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String,System.String,DataTools.MessageBoxEx.MessageBoxExButtonSet)"\]
+Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a><br />A <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a> value
 
 ## See Also
 

@@ -1,7 +1,7 @@
-# MessageBoxExButton Constructor (String, MessageBoxExResult, Boolean)
+# MessageBoxExButton Constructor 
  
 
-Create a new standard button.
+Create a new empty button.
 
 **Namespace:**&nbsp;<a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx</a><br />**Assembly:**&nbsp;MessageBoxEx (in MessageBoxEx.dll) Version: 1.0.0.0 (1.0.0.0)
 
@@ -9,25 +9,14 @@ Create a new standard button.
 
 **C#**<br />
 ``` C#
-public MessageBoxExButton(
-	string caption,
-	MessageBoxExResult result,
-	bool isDefault = false
-)
+public MessageBoxExButton()
 ```
 
 **VB**<br />
 ``` VB
-Public Sub New ( 
-	caption As String,
-	result As MessageBoxExResult,
-	Optional isDefault As Boolean = false
-)
+Public Sub New
 ```
 
-
-#### Parameters
-&nbsp;<dl><dt>caption</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />The button text</dd><dt>result</dt><dd>Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">DataTools.MessageBoxEx.MessageBoxExResult</a><br />The button result</dd><dt>isDefault (Optional)</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.boolean" target="_blank">System.Boolean</a><br />Is the default button</dd></dl>
 
 ## See Also
 

@@ -26,7 +26,7 @@ Public Shared Function Show (
 &nbsp;<dl><dt>message</dt><dd>Type: <a href="https://docs.microsoft.com/dotnet/api/system.string" target="_blank">System.String</a><br />Text to display in the box</dd></dl>
 
 #### Return Value
-Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a><br />\[Missing <returns> documentation for "M:DataTools.MessageBoxEx.MessageBoxEx.Show(System.String)"\]
+Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a><br />A <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a> value
 
 ## See Also
 

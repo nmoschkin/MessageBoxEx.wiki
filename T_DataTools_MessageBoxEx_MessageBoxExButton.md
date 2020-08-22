@@ -24,10 +24,11 @@ The MessageBoxExButton type exposes the following members.
 
 
 ## Constructors
-&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_MessageBoxEx_MessageBoxExButton__ctor">MessageBoxExButton(String, MessageBoxExResult, Boolean)</a></td><td>
-Create a new standard button.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_MessageBoxEx_MessageBoxExButton__ctor_2">MessageBoxExButton(String, Object, Boolean)</a></td><td>
-Create a new custom button with a custom result value.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_MessageBoxEx_MessageBoxExButton__ctor_1">MessageBoxExButton(String, MessageBoxExResult, Bitmap, Boolean)</a></td><td>
-Create a new standard button with an image.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_MessageBoxEx_MessageBoxExButton__ctor_3">MessageBoxExButton(String, Object, Bitmap, Boolean)</a></td><td>
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_MessageBoxEx_MessageBoxExButton__ctor">MessageBoxExButton()</a></td><td>
+Create a new empty button.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_MessageBoxEx_MessageBoxExButton__ctor_1">MessageBoxExButton(String, MessageBoxExResult, Boolean)</a></td><td>
+Create a new standard button.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_MessageBoxEx_MessageBoxExButton__ctor_3">MessageBoxExButton(String, Object, Boolean)</a></td><td>
+Create a new custom button with a custom result value.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_MessageBoxEx_MessageBoxExButton__ctor_2">MessageBoxExButton(String, MessageBoxExResult, Bitmap, Boolean)</a></td><td>
+Create a new standard button with an image.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_MessageBoxEx_MessageBoxExButton__ctor_4">MessageBoxExButton(String, Object, Bitmap, Boolean)</a></td><td>
 Create a new custom button with an image.</td></tr></table>&nbsp;
 <a href="#messageboxexbutton-class">Back to Top</a>
 
@@ -36,7 +37,7 @@ Create a new custom button with an image.</td></tr></table>&nbsp;
 Custom result</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_MessageBoxEx_MessageBoxExButton_DropDownMenuButtons">DropDownMenuButtons</a></td><td>
 Collection of buttons for a drop-down menu.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_MessageBoxEx_MessageBoxExButton_DropDownPlacement">DropDownPlacement</a></td><td>
 Sets the placement for the drop-down menu.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_MessageBoxEx_MessageBoxExButton_Image">Image</a></td><td>
-Custom icon</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_MessageBoxEx_MessageBoxExButton_IsDefault">IsDefault</a></td><td>
+Specifies the custom icon to display.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_MessageBoxEx_MessageBoxExButton_IsDefault">IsDefault</a></td><td>
 Marks this button as default. Note, if there is more than one default button set, the first one wins.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_MessageBoxEx_MessageBoxExButton_Message">Message</a></td><td>
 Button text</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_MessageBoxEx_MessageBoxExButton_Result">Result</a></td><td>
 MessageBox result</td></tr></table>&nbsp;

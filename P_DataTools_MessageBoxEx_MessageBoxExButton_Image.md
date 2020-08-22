@@ -1,7 +1,7 @@
 # MessageBoxExButton.Image Property 
  
 
-Custom icon
+Specifies the custom icon to display.
 
 **Namespace:**&nbsp;<a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx</a><br />**Assembly:**&nbsp;MessageBoxEx (in MessageBoxEx.dll) Version: 1.0.0.0 (1.0.0.0)
 

@@ -9,19 +9,19 @@ Specifies the message box type.
 
 **C#**<br />
 ``` C#
-public MessageBoxExButtonSet MessageBoxType { get; set; }
+public MessageBoxExType MessageBoxType { get; set; }
 ```
 
 **VB**<br />
 ``` VB
-Public Property MessageBoxType As MessageBoxExButtonSet
+Public Property MessageBoxType As MessageBoxExType
 	Get
 	Set
 ```
 
 
 #### Property Value
-Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExButtonSet">MessageBoxExButtonSet</a>
+Type: <a href="T_DataTools_MessageBoxEx_MessageBoxExType">MessageBoxExType</a>
 
 ## See Also
 

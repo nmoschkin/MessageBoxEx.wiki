@@ -1,7 +1,4 @@
-# MessageBoxExIcons Enumeration
- 
-
-MessageBoxEx Icon Types
+# MessageBoxExIcons Enumeration<a href="T_DataTools_MessageBoxEx_MessageBoxEx">MessageBoxEx</a> Icon Types.
 
 **Namespace:**&nbsp;<a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx</a><br />**Assembly:**&nbsp;MessageBoxEx (in MessageBoxEx.dll) Version: 1.0.0.0 (1.0.0.0)
 
