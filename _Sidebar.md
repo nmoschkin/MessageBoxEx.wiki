@@ -5,6 +5,7 @@
   - [MessageBoxExButton Class](T_DataTools_MessageBoxEx_MessageBoxExButton)
   - [MessageBoxExButtonSet Enumeration](T_DataTools_MessageBoxEx_MessageBoxExButtonSet)
   - [MessageBoxExConfig Class](T_DataTools_MessageBoxEx_MessageBoxExConfig)
+  - [ResourceTextConfig Class](T_DataTools_MessageBoxEx_ResourceTextConfig)
   - [DropDownPlacement Enumeration](T_DataTools_MessageBoxEx_DropDownPlacement)
   - [MessageBoxExIcons Enumeration](T_DataTools_MessageBoxEx_MessageBoxExIcons)
   - [MessageBoxExResult Enumeration](T_DataTools_MessageBoxEx_MessageBoxExResult)

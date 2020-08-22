@@ -1,7 +1,7 @@
 # MessageBoxExConfig.Dismissed Property 
  
 
-Indicates that the box was dismissed without the user clicking any button (either by navigating to a URL or closing withe window with the X.)
+Indicates that the box was dismissed without the user clicking any button (either by navigating to a URL or closing the window with the X.)
 
 **Namespace:**&nbsp;<a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx</a><br />**Assembly:**&nbsp;MessageBoxEx (in MessageBoxEx.dll) Version: 1.0.0.0 (1.0.0.0)
 
