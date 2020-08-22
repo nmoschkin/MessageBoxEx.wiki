@@ -1,7 +1,7 @@
 # ResourceTextConfig Class
  
 
-class to customize the localization of system message box types. This class is indexed by <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a> values mapped to resource keys. See the <a href="P_DataTools_MessageBoxEx_ResourceTextConfig_Item">Indexer</a> help page for more information.
+Class to customize the localization of system message box types. This class is indexed by <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a> values mapped to resource keys. See the <a href="P_DataTools_MessageBoxEx_ResourceTextConfig_Item">Indexer</a> help page for more information.
 
 
 ## Inheritance Hierarchy
