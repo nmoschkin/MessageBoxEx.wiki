@@ -1,7 +1,7 @@
 # ResourceTextConfig Constructor 
  
 
-Create a new instance of MessageBoxExLocalizationConfig
+Create a new instance of <a href="T_DataTools_MessageBoxEx_ResourceTextConfig">ResourceTextConfig</a>
 
 **Namespace:**&nbsp;<a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx</a><br />**Assembly:**&nbsp;MessageBoxEx (in MessageBoxEx.dll) Version: 1.0.0.0 (1.0.0.0)
 

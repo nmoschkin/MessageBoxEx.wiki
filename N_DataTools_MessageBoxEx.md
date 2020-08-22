@@ -5,7 +5,7 @@
 Enhanced Windows Desktop MessageBox replacement</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DataTools_MessageBoxEx_MessageBoxExButton">MessageBoxExButton</a></td><td>
 Class that represents a button on the dialog box.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DataTools_MessageBoxEx_MessageBoxExConfig">MessageBoxExConfig</a></td><td>
 Configuration object to be passed to MessageBoxEx.Show() containing parameters and customization options for the dialog box.</td></tr><tr><td>![Public class](media/pubclass.gif "Public class")</td><td><a href="T_DataTools_MessageBoxEx_ResourceTextConfig">ResourceTextConfig</a></td><td>
-class to customize the localization of system message box types.</td></tr></table>
+class to customize the localization of system message box types. This class is indexed by <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a> values mapped to resource keys. See the <a href="P_DataTools_MessageBoxEx_ResourceTextConfig_Item">Indexer</a> help page for more information.</td></tr></table>
 
 ## Enumerations
 &nbsp;<table><tr><th></th><th>Enumeration</th><th>Description</th></tr><tr><td>![Public enumeration](media/pubenumeration.gif "Public enumeration")</td><td><a href="T_DataTools_MessageBoxEx_DropDownPlacement">DropDownPlacement</a></td><td>

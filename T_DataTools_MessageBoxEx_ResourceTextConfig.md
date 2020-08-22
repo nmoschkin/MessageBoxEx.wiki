@@ -1,7 +1,7 @@
 # ResourceTextConfig Class
  
 
-class to customize the localization of system message box types.
+class to customize the localization of system message box types. This class is indexed by <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a> values mapped to resource keys. See the <a href="P_DataTools_MessageBoxEx_ResourceTextConfig_Item">Indexer</a> help page for more information.
 
 
 ## Inheritance Hierarchy
@@ -25,13 +25,13 @@ The ResourceTextConfig type exposes the following members.
 
 ## Constructors
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_DataTools_MessageBoxEx_ResourceTextConfig__ctor">ResourceTextConfig</a></td><td>
-Create a new instance of MessageBoxExLocalizationConfig</td></tr></table>&nbsp;
+Create a new instance of ResourceTextConfig</td></tr></table>&nbsp;
 <a href="#resourcetextconfig-class">Back to Top</a>
 
 ## Properties
 &nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_MessageBoxEx_ResourceTextConfig_CultureInfo">CultureInfo</a></td><td>
 Gets or sets the CultureInfo associated with this instance.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_MessageBoxEx_ResourceTextConfig_Item">Item</a></td><td>
-Gets or sets the resource key to use for the specified index.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_MessageBoxEx_ResourceTextConfig_ResourceId">ResourceId</a></td><td>
+Gets or sets the resource key to use for the specified index. For localization, each member of <a href="T_DataTools_MessageBoxEx_MessageBoxExResult">MessageBoxExResult</a> has a default resource key associated with it. Use this indexer to set a different value.</td></tr><tr><td>![Public property](media/pubproperty.gif "Public property")</td><td><a href="P_DataTools_MessageBoxEx_ResourceTextConfig_ResourceId">ResourceId</a></td><td>
 Gets the current Resource identifier string.</td></tr></table>&nbsp;
 <a href="#resourcetextconfig-class">Back to Top</a>
 
