@@ -1,4 +1,6 @@
-# MessageBoxExType Enumeration<a href="T_DataTools_MessageBoxEx_MessageBoxEx">MessageBoxEx</a> message box types (a collection of standard buttons.) Where possible, these values correspond directly to the equivalent <a href="https://docs.microsoft.com/dotnet/api/system.windows.forms.messageboxbuttons" target="_blank">MessageBoxButtons</a> values.
+# MessageBoxExType Enumeration<a href="T_DataTools_MessageBoxEx_MessageBoxEx">
+
+MessageBoxEx</a> message box types (a collection of standard buttons.) Where possible, these values correspond directly to the equivalent <a href="https://docs.microsoft.com/dotnet/api/system.windows.forms.messageboxbuttons" target="_blank">MessageBoxButtons</a> values.
 
 **Namespace:**&nbsp;<a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx</a><br />**Assembly:**&nbsp;MessageBoxEx (in MessageBoxEx.dll) Version: 1.0.0.0 (1.0.0.0)
 
