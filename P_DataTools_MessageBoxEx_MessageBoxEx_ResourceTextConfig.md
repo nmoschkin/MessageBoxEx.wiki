@@ -1,7 +1,7 @@
 # MessageBoxEx.ResourceTextConfig Property 
  
 
-Gets the current localized text resources configuration.
+Gets or sets the current localized text resources configuration.
 
 **Namespace:**&nbsp;<a href="N_DataTools_MessageBoxEx">DataTools.MessageBoxEx</a><br />**Assembly:**&nbsp;MessageBoxEx (in MessageBoxEx.dll) Version: 1.0.0.0 (1.0.0.0)
 
